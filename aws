@@ -1,0 +1,2 @@
+• Git Merge. Joins two branch histories together by creating a new merge commit that has two parent commits. All existing commits remain untouched with their original commit hashes and timestamps.
+• Git Rebase. Moves or replays your feature branch commits one by one onto the tip of the target branch. Because each replayed commit gets a brand-new parent, Git generates new commit hashes, effectively rewriting project history.
