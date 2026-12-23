@@ -1,3 +1,13 @@
-x=10
-y=20
-z=x+y
+
+git merge	
+Commit History	Preserves complete, chronological branch history	Rewrites history into a single straight line
+git rebase
+Extra Commits	Creates an explicit merge commit	No merge commits
+git merge	
+Commit IDs	Keeps original commit hashes intact	Generates new commit hashes for replayed commits
+git rebase
+Conflict Resolution	Resolved all at once in a single merge commit	Resolved step-by-step for each replayed commit
+git merge	
+Safety on Shared Branches	Safe for public/shared branches	Dangerous if others have pulled the branch
+git rebase
+Dangerous if others have pulled the branch
